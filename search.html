@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Overlay Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3e9e3;
+    }
+
+    /* Header area */
+    header {
+      background-color: black;
+      color: white;
+      padding: 20px;
+      position: relative;
+    }
+
+    .contact-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .search-icon {
+      cursor: pointer;
+      font-size: 20px;
+      user-select: none;
+    }
+
+    /* Search overlay */
+    .search-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 100px;
+      background-color: #111;
+      z-index: 1000;
+      padding: 30px 50px;
+      box-sizing: border-box;
+    }
+
+    .search-overlay input {
+      width: 90%;
+      padding: 10px;
+      font-size: 18px;
+      background: #111;
+      border: none;
+      color: white;
+      outline: none;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      font-size: 24px;
+      color: white;
+      cursor: pointer;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="contact-section">
+      <div class="contact-title">CONTACT</div>
+      <div class="search-icon" onclick="openSearch()">🔍</div>
+    </div>
+  </header>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <input type="text" placeholder="Type and hit enter...">
+    <div class="close-btn" onclick="closeSearch()">×</div>
+  </div>
+
+  <script>
+    function openSearch() {
+      document.getElementById('searchOverlay').style.display = 'block';
+    }
+
+    function closeSearch() {
+      document.getElementById('searchOverlay').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

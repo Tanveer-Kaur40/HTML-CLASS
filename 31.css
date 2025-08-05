@@ -1,0 +1,142 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+header{
+    position: absolute;
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    /* padding: 25px 60px; */
+    background-color: black;
+    color: white;
+    height: fit-content;
+}
+
+.logo img{
+    height: 65px;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding-top: 25px;
+}
+
+.navbar a{
+    color: rgb(172, 170, 170);
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 200;
+}
+
+/* .bg {
+    width: 100%;
+
+} */
+
+
+.video-background {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-background video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  padding: 40px;
+}
+
+.hero-content {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  font-weight: 600;
+  text-shadow: 1px;
+  
+}
+
+.hero-content p {
+  font-size: 20px;
+  /* line-height: 1.4; */
+}
+
+.explore-button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: 2px solid white;
+  color: white;
+  width: fit-content;
+  margin: 0 auto; 
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.explore-button:hover {
+  background-color: white;
+  color: black;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 40px 20px;
+  flex-wrap: wrap; 
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05); 
+}
+
+.card p {
+  margin-top: 15px;
+  font-size: 20px;
+  font-family: 'Georgia', serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+
+

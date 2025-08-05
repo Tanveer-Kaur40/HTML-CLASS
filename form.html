@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front End</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <!-- <form action="submit">
+        <h1><center>FORM</center></h1>
+        <br><br><br><hr><hr>
+        <br><br><br>
+<div class="main">
+        <label class="first">First Name:</label> &nbsp;
+        <input type="text" name="First Name" required>
+<br><br>
+        <label class="last">Last Name:</label> &nbsp;
+        <input type="text" name="Last Name">
+        <br><br>
+        <label class="mail">Email:</label> &nbsp;
+        <input type="email" name="Email" required>
+        <br><br>
+        <label class="pass">Create Password:</label> &nbsp;
+        <input type="password" name="Password" password>
+        <br><br>
+        <label class="gender">Gender:</label>&nbsp;
+        <input type="radio" id="mail" name="gender" value="mail">
+        <label class="male">Male</label>&nbsp;
+        <input type="radio" id="Male" name="gender" value="Male">
+        <label class="female">Female</label>&nbsp;
+        <input type="radio" id="Female" name="gender" value="Female">
+        <br><br>
+        <button class="end">Submit</button>
+</div>
+    </form> -->
+
+ <!-- <input type="text" pattern="[a-zA-Z]" title="text to display" required="required"> -->
+<!-- 
+//aria-label: string store kre ga , aria-hidden, roll="alert" -->
+ <header>
+    <h1><center>Registration Form</center></h1>
+ </header>
+
+
+<main>
+    <fieldset style="border-radius: 2%; border: 2px solid whitesmoke;  box-shadow: 0 8px 16px rgba(249, 248, 248, 0.89); position: sticky; width: 50%; margin-left: 25%;"   >
+        <h1><center>User Details</center></h1>
+    <section aria-labelledby="formHeading">
+        <label class="Name">Full Name:</label>
+        <input type="text" name="Full Name" id="Full Name" pattern="[a-zA-Z]{2}" title="Only alphabet values are valid and must have 2 alphabets" required>
+        <br><br><br>
+        <label>Email:</label>
+        <input type="email" name="Email" id="Email" placeholder="youexample@gmail.com" pattern="[a-zA-Z0-9@.]" title="Plase enter valid Email Id" required><br><br><br>
+        <label>Age:</label>
+        <input type="number" name="age" id="age" pattern="[0-9]" min="18" max="99" placeholder="Valid age is 18 and above" rquired><br><br><br>
+        <label>Pin Code</label>
+        <input type="number" name="Pincode" id="Pincode" pattern="[0-9]{6}" title="Please enter valid 6 digit pin"><br><br><br>
+        <label>Gender:</label>
+       <input type="radio" id="mail" name="gender" value="mail">
+        <label class="male">Male</label>&nbsp;
+        <input type="radio" id="Male" name="gender" value="Male">
+        <label class="female">Female</label>&nbsp;
+        <input type="radio" id="Female" name="gender" value="Female"><br><br><br>
+        <button type="submit">Submit</button>
+</fieldset>
+    </section>
+</main>
+
+    
+</body>
+</html>
+
+
+
+
+
+

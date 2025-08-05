@@ -1,0 +1,74 @@
+/* *{
+    font-family: 'Times New Roman', Times, serif;
+}
+#main-header {
+    color: red;
+    text-align: center;
+
+}
+.tagline{
+    color: rgb(88, 124, 222);
+} */
+
+
+/* position 5 h by default static hote h, related , sticky, fixed
+dislay: block, inline, inline-block(height-width), none, flex*/
+
+
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.first{
+     position:sticky;
+     top: 0;
+    background-color: black;
+    height: 45px;
+    justify-content: space-between;
+
+}
+.child{
+   
+gap: 30px;
+padding-top: 10px;
+text-align: right;
+
+}
+.item{
+    color: white;
+    display: inline;
+align-items: center;
+font-size: 25px;
+    /* text-align: right; */
+    
+}
+h1{
+    display: none;
+}
+.box1{
+    display: inline;
+    border: 2px solid black;
+    gap: 25px;
+}
+.box2{
+    display: block;
+    border: 2px solid black;
+}
+.hey{
+    height: 70vh;
+    width: 100vb;
+    border: 2px solid black;
+}
+
+.hello{
+    margin-top: 25px;
+    height: 70vh;
+    width: 100vb;
+    border: 2px solid black;
+}
+.hi{
+    color: rgb(10, 219, 226);
+    
+}
